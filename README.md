@@ -2,12 +2,11 @@
 
 <a href="#vinod-email">kvinodchand@gmail.com</a>, <a href="#vinod-phone">+91 8269364656</a>
 
-<b>DOB</b> - <a href="vinod-dob">1991, April 01</a>, <b>WORK EXPERIENCE</b> - <a href="vinod-experience">6+ years</a>
+<b>DOB</b> - <a href="vinod-dob">1991, April 01</a>, <b>WORK EXPERIENCE</b> - <a href="vinod-experience">10+ years</a>
 
 > <ul><b>Brief Introduction</b><ul>
 >
-> A simple, curious, autodidact programmer willing to learn, explore, code and solve 
-the problems. I dont have a theoretical knowledge, but ton of practical experience.
+> Passionate Senior Android Developer with 10+ years of experience architecting, building, and scaling high-performance Native Android (Kotlin, Core Java, Jetpack Compose) and cross-platform (React Native) applications across Healthcare and Fintech domains. Proven track record of leading engineering teams, implementing Clean Architecture (MVVM/MVI), and optimizing app performance to maintain 99.8%+ crash-free sessions.
 
 
 ## WORK EXPERIENCE
